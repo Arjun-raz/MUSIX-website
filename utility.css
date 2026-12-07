@@ -1,0 +1,372 @@
+.body {
+    background-color: black;
+    color: white;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+
+.flexbox {
+    display: flex;
+}
+
+
+.justify-center {
+    justify-content: center;
+}
+
+.align-item {
+    align-items: center;
+}
+
+.home {
+    margin: 5px;
+    padding: 5px;
+    overflow: auto;
+}
+
+.home ul {
+    padding: 10px;
+
+}
+
+.home ul li {
+    display: flex;
+    width: 15px;
+    list-style: none;
+    gap: 15px;
+    margin: 15px;
+    
+
+}
+
+.logo {
+    display: flex;
+    width: 35px;
+    margin-left: 8px;
+    gap: 5px;
+    font-size: x-large;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 600;
+    color: rgb(128, 0, 128);
+
+
+}
+
+
+.left {
+    width: 25vw;
+    margin: 5px;
+    max-height: 95vw;
+}
+
+.invert {
+    filter: invert(1);
+}
+
+.bg-grey {
+    background-color: #121212;
+}
+
+.bg-black {
+    background-color: black;
+    color: white;
+}
+
+.rounded {
+    border-radius: 10px;
+}
+
+.library {
+    margin: 5px;
+    padding: 10px;
+    margin-top: 10px;
+    gap: 10px;
+    color: grey;
+    min-height: 75vh;
+    position: relative;
+}
+
+.heading {
+    filter: invert(1);
+    gap: 10px;
+    overflow: auto;
+}
+
+.footer a {
+    color: grey;
+
+    font-size: 12px;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+}
+
+.footer {
+    display: flex;
+    gap: 15px;
+    position: absolute;
+    bottom: 0;
+}
+
+.createplaylist {
+    background-color: rgba(240, 236, 236, 0.152);
+    color: white;
+    border-radius: 5px;
+    margin: 5px;
+    padding: 5px;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    overflow: auto;
+}
+
+.createplaylist h4 {
+    margin: 10px;
+}
+
+.createplaylist h5 {
+    margin: 10px;
+}
+
+.browsepodcast {
+    background-color: rgba(240, 236, 236, 0.152);
+    color: white;
+    border-radius: 5px;
+    margin: 5px;
+    padding: 5px;
+    margin-top: 10px;
+    margin-bottom: 6px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    overflow: auto;
+}
+
+.browsepodcast h4 {
+    margin: 10px;
+}
+
+.browsepodcast h5 {
+    margin: 10px;
+}
+
+.button {
+    border-radius: 50px;
+    margin: 5px;
+    padding: 10px;
+    font-weight: bolder;
+}
+
+.right {
+    width: 75vw;
+    margin: 5px;
+    position: relative;
+    height: 50vw;
+
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    margin: 5px;
+    margin-left: -5px;
+    height: 50px;
+}
+
+.colorr1 {
+    background-color: white;
+    color: black;
+    border-radius: 30px;
+    margin: 5px;
+    padding: 10px;
+    font-weight: bolder;
+    width: 78px;
+    cursor: pointer;
+}
+
+.colorr2 {
+    background-color: rgb(29, 27, 27);
+    color: grey;
+    border-radius: 30px;
+    margin: 5px;
+    padding: 10px;
+    font-weight: bolder;
+    width: 78px;
+    cursor: pointer;
+}
+
+.nav {
+    margin: 5px;
+    display: flex;
+}
+
+.button2 {
+    display: flex;
+}
+
+.spotifyplaylist {
+    margin: 10px;
+    padding: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+.cardcontainer {
+    margin: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    max-height: 75vh;
+    overflow-y: scroll;
+}
+
+.spotifyplaylist .card {
+    width: 200px;
+    gap: 10px;
+
+}
+
+.card img {
+    width: 100%;
+    object-fit: contain;
+    height: 150px;
+}
+
+.card {
+    margin: 10px;
+    background-color: rgb(29, 27, 27);
+    padding: 10px;
+    border-radius: 15px;
+    position: relative;
+    height: 220px;
+}
+
+.play {
+    width: 28px;
+    height: 28px;
+    background-color: rgb(128, 0, 128);
+    border-radius: 50%;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    bottom: 88px;
+    right: 17px;
+    opacity: var(--a);
+    transition: all 1s ease-out;
+    position: absolute;
+    
+
+}
+
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #333;
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background-color: #222;
+}
+
+.colorr1:hover {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.colorr2:hover {
+    font-size: 12px;
+    font-weight: bold;
+
+}
+
+.playbar {
+    background-color: rgb(128, 0, 128);
+    color: white;
+    position: fixed;
+    bottom: 0;
+    padding: 10px;
+    height: 5%;
+    width: 65vw;
+    margin-bottom: 10px;
+    border-radius: 15px;
+
+}
+
+.songbutton {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 20px;
+}
+
+.songlist {
+    height: 300px;
+    overflow: auto;
+}
+
+.songlist ul {
+    margin: 12px;
+}
+
+.songlist ul li {
+    list-style-type: decimal;
+    display: flex;
+    gap: 35px;
+    cursor: pointer;
+    padding: 10px;
+    border: 1px solid rgb(128, 0, 128);
+    border-radius: 5px;
+    overflow: auto;
+
+}
+
+.playnow {
+    display: flex;
+    font-size: 10px;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+
+}
+
+.playnow img {
+    width: 30px;
+}
+
+.seekbar {
+    height: 1px;
+    width: 97%;
+    border: 4px solid rgb(69, 8, 50);
+    border-radius: 8px;
+    position: absolute;
+    bottom: 5px;
+    background-color:rgb(69, 8, 50) ;
+    
+}
+
+.circle {
+    width: 12px;
+    height: 12px;
+    border-radius: 12px;
+    background-color: black;
+    position: relative;
+    bottom: 6px;
+    left: -1%;
+    transition: left 0.5s;
+
+}
+
+.songbutton{
+    cursor: pointer;
+}
+
+.pause{
+    
+}
